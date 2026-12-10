@@ -31,8 +31,8 @@ const at = <T>(xs: readonly T[], i: number): Option<T> =>
   i >= 0 && i < xs.length ? some(xs[i] as T) : none; // bounds checked above
 ```
 
-> [!NOTE] `Option` or `Maybe`?
-> These are the same type under two naming traditions. Haskell and its relatives call it `Maybe` (`Just` / `Nothing`). The ML family, Rust, Scala, and Lean call it `Option` (`Some` / `None`). This note uses `Option`, but everything here applies equally to `Maybe`. Poincaré's quote above gives one name to different things. Programmers just as often do the reverse and give different names to the same thing.
+> [!NOTE]
+> `Option` or `Maybe`? These are the same type under two naming traditions. Haskell and its relatives call it `Maybe` (`Just` / `Nothing`). The ML family, Rust, Scala, and Lean call it `Option` (`Some` / `None`). This note uses `Option`, but everything here applies equally to `Maybe`. Poincaré's quote above gives one name to different things. Programmers just as often do the reverse and give different names to the same thing.
 
 Now grab the first, third, and fifth items. Every lookup might be `none`, so every lookup needs a check.
 
